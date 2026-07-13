@@ -1,0 +1,354 @@
+#htmlPage
+	{
+	width: 786;
+	background-color: #ea591b;
+	border: 2px solid #ea591b;
+	}
+
+#topHeaderBox
+	{
+	padding: 0;
+	margin: 0;
+	border: 0;
+	background-color: #ffffff;
+	font-family: "Arial"; font-size: 14px;text-decoration: none;
+	}
+
+#topAdvertBox
+	{
+	padding: 0;
+	border-bottom: 0;
+	background-color: #bbcff1;
+	text-align:center;
+	font-family: "Arial"; font-size: 14px;text-decoration: none;
+	}
+
+TABLE.topMenuTable
+	{
+	width: 100%;spacing:0;padding:0;border:0;
+	}
+
+#topMenuBox
+	{
+	padding: 0;
+	text-align:center;
+	font-family: "Arial"; font-size: 14px;text-decoration: none;
+	border-style:groove;background-color:#ed870f;border-color:#ea591b;border-width:thin;
+	}
+.topMenuText 
+	{
+	font-family: "Arial"; font-size: 16px;text-decoration: none;color: #000000;font-weight:bold;
+	}
+a.topMenuText:hover
+	{
+	text-decoration: underline;
+	}
+
+#serviceBox
+	{
+	margin: 0;
+	border: 0;
+	padding: 0;
+	background-color: #ffffff;
+	text-align:center;
+	font-family: "Arial"; font-size: 14px;text-decoration: none;
+	}
+
+.serviceText 
+	{
+	font-family: "Arial"; font-size: 14px;text-decoration: none;color: #000000;font-weight: bold;
+	}
+
+#statusBox
+	{
+	padding: 0;
+	text-align: center;
+	font-family: "Arial"; font-size: 14px;text-decoration: none;
+	border-style:groove;background-color:#ed870f;border-color:#ea591b;border-width:thin;
+	}
+.statusText 
+	{
+	font-family: "Arial"; font-size: 14px;text-decoration: none;color: #000000;font-weight: bold;
+	}
+
+#statusBox2
+	{
+	width: 300px;
+	float: center;
+	padding: 0;
+	text-align: center;
+	font-family: "Arial"; font-size: 14px;text-decoration: none;
+	border-style:groove;background-color:#ed870f;border-color:#ea591b;border-width:thin;
+	}
+.statusText2 
+	{
+	font-family: "Arial"; font-size: 14px;text-decoration: none;color: #000000;font-weight: bold;
+	}
+
+#mainMessageBox
+	{
+	padding: 0;
+	text-align:center;
+	font-family: "Arial"; font-size: 14px;text-decoration: none;color:red;font-weight:bold;
+	background-color:#CCCCCC;border-style:groove;border-color:#ed870f;border-width:thin;
+	}
+.mainMessageText
+	{
+	font-family: "Arial"; font-size: 12px;color:red;text-decoration: none;font-weight: bold;
+	}
+
+#errorMessageBox
+	{
+	padding: 0;
+	text-align:center;
+	font-family: "Arial"; font-size: 14px;text-decoration: none;color:red;font-weight:bold;
+	background-color:#CCCCCC;border-style:groove;groove;border-color:#ed870f;border-width:thin;
+	}
+.errorMessageText
+	{
+	font-family: "Arial"; font-size: 12px;color:red;text-decoration: none;font-weight: bold;
+	}
+
+#navigationBox
+	{
+	clear: both;
+	margin: 0;
+	padding: 0;
+	border-bottom: 1px solid #ea591b;
+	background-color: #FFFFFF;
+	text-align:center;
+	}
+.navigationText
+	{
+	font-family: "Arial"; font-size: 14px;text-decoration: none;color: #000000;font-weight:
+	}
+
+#footerBox
+	{
+	clear: both;
+	padding: 0;
+	margin: 0;
+	border: 0;
+	font-family: "Arial"; font-size: 10px;text-decoration: none;
+	border-style:groove;background-color:#ed870f;border-color:#ea591b;border-width:thin;
+	}
+.footerText
+	{
+	font-family: "Arial"; font-size: 10px;font-weight: bold;
+	}
+
+#topHeaderBox h1
+	{
+	padding: 0;
+	margin: 0;
+	}
+
+#topAdvertBox h1
+	{
+	padding: 0;
+	margin: 0;
+	}
+
+#leftSideBox
+	{
+	float: left;
+	margin: 0;
+	padding: 0;
+	background-color: #ea591b;
+	font-family: "Arial"; font-size: 14px;text-decoration: none;
+	text-align:left;
+	}
+.treeMenuText 
+	{
+	font-family: "Arial"; font-size: 14px;text-decoration: none;color: #000000;
+	}
+a.treeMenuText:hover
+	{
+	text-decoration: underline;
+	}
+
+#rightSideBox
+	{
+	float: right;
+	width: 180px;
+	margin: 0;
+	padding: 0;
+	background-color: #5c91c0;
+	font-family: "Arial"; font-size: 14px;text-decoration: none;
+	text-align:left;
+	}
+
+#searchBox
+	{
+	width: 180px;
+	padding: 0;
+	background-color: gray;
+	text-align:center;
+	font-family: "Arial"; font-size: 14px;text-decoration: none;
+	}
+
+#contentBox
+	{
+	padding: 0;
+	margin: 0;
+	border: 0;
+	border-top: 1px solid #ea591b;
+	background-color:#ffffff;
+	font-family: "Arial"; font-size: 14px;text-decoration: none;
+	}
+
+#contentBoxLR
+	{
+	margin-left: 180px;
+	border-left: 1px solid gray;
+	margin-right: 180px;
+	border-right: 1px solid gray;
+	padding: 1em;
+	max-width: 36em;
+	background-color: #ccc;
+	}
+
+.buttonBox { margin: .05em .2em .05em 0; }
+
+.contentMainAddress 
+	{
+	font-family: Arial; font-size: 14pt; color: #B3261F; TEXT-DECORATION: none;
+	text-align: justify;
+	}
+
+A.contentMainAddress:hover { font-family: Arial; font-size: 14pt; color: #F78421; TEXT-DECORATION: underline;}
+.contentSubAddress { font-family: Arial; font-size: 12pt; color: #000000; TEXT-DECORATION: none;}
+
+.contentText { font-family: Arial; font-size: 10pt; color: #000000; TEXT-DECORATION: none;LINE-HEIGHT: 1.4em;text-align:justify;}
+
+.liMenuText { font-family: Arial; font-size: 8pt; color: #B3261F; TEXT-DECORATION: none;LINE-HEIGHT: 1.4em;text-align:justify;type:square;}
+A.liMenuText:hover { font-family: Arial; font-size: 8pt; color: #B3261F; TEXT-DECORATION: underline;LINE-HEIGHT: 1.4em;text-align:justify;type:square;}
+
+.contentSubText { font-family: Arial; font-size: 10pt; color: #555555; TEXT-DECORATION: none;LINE-HEIGHT: 1.4em;text-align:justify;}
+.contentSubTextLeftMargin8 { font-family: Arial; font-size: 10pt; color: #555555; TEXT-DECORATION: none;LINE-HEIGHT: 1.4em;text-align:justify;MARGIN-LEFT: 8px;}
+.contentSubTextLeftMargin20 { font-family: Arial; font-size: 10pt; color: #555555; TEXT-DECORATION: none;LINE-HEIGHT: 1.4em;text-align:justify;MARGIN-LEFT: 20px;}
+.contentSubTextLeftMargin40 { font-family: Arial; font-size: 10pt; color: #555555; TEXT-DECORATION: none;LINE-HEIGHT: 1.4em;text-align:justify;MARGIN-LEFT: 40px;}
+.contentSubTextLeftMargin80 { font-family: Arial; font-size: 10pt; color: #555555; TEXT-DECORATION: none;LINE-HEIGHT: 1.4em;text-align:justify;MARGIN-LEFT: 80px;}
+.contentTextUnderline { font-family: Arial; font-size: 10pt; color: #B3261F; TEXT-DECORATION: underline;}
+A.ontentTextUnderline:hover { font-family: Arial; font-size: 10pt; color: #F78421; TEXT-DECORATION: underline;}
+
+.contentTable { font-family: Tahoma, Arial, Helvetica, sans-serif; font-size: 10pt; color: #000000; TEXT-DECORATION: none;LINE-HEIGHT: 1.4em;text-align:justify;border:thin;}
+.contentTableHeadColor { background-color: #e8e8e8;}
+.contentJump { font-family: Arial; font-size: 10pt; color: #F78421; TEXT-DECORATION: underline;}
+.contentSeparator { background-color: #f78421;}
+#leftSideBox p { margin: 1em 1em 1em 1em; }
+#rightSideBox p { margin: 1em 1em 1em 1em; }
+#contentBox h2 { margin: 0 0 .5em 0; }
+#rightSideBox h1 { margin: .5em .4em .5em .4em; }
+#searchBox p { margin: 1em 1em 1em 1em; }
+#serviceBox p { margin: .2em .5em .2em .5em; }
+#topMenuBox p { margin: .2em .5em .2em .5em; }
+#statusBox p { margin: .2em .5em .2em .5em; }
+#statusBox2 p { margin: .2em .5em .2em .5em; }
+#mainMessageBox p { margin: .2em 1em .2em 1em; }
+#errorMessageBox p { margin: .2em 1em .2em 1em; }
+#footerBox p { margin: .5em 1em .5em 1em; }
+
+INPUT, TEXTAREA, SELECT 
+	{
+ font-family: Arial; font-size: 10pt; color: #555555; TEXT-DECORATION: none;LINE-HEIGHT: 1.4em;text-align:justify;
+	}
+.phpmaker 
+	{
+	font-family: "Arial"; font-size: 12px;text-decoration: none;
+	}
+.leftmenu 
+	{
+	font-family: "Arial"; font-size: 12px;color: #000000;text-decoration: none;font-weight: bold;
+	}
+.treeitemheadbox
+	{
+	border-style:solid;background-color:#ed870f;border-color:#ed870f;border-width:thin;
+	}
+.treeitemmenu 
+	{
+	font-family: "Arial"; font-size: 14px;color: #ffffff;text-decoration: none;font-weight: bold;
+	}
+
+.header 
+	{
+	font-family: "Arial"; font-size: 14px;text-decoration: none;
+	}
+.newitemcounttext 
+	{
+	font-family: "Arial"; font-size: 14px;text-decoration: none;color: blue;font-weight: bold;
+	}
+.topBanner 
+	{
+	font-family: "Arial"; font-size: 24px;font-weight: bold;
+	}
+.ewTableOrderIndicator 
+	{
+	font-family: Webdings;
+	}
+
+
+.pagebackground
+	{
+	}
+.color1 
+	{
+	background-color: #f1f2eb;
+	}
+.color2
+	{
+	background-color: #ed870f;
+	}
+.color3
+	{
+	background-color: #ea591b;
+	}
+.color4
+	{
+	background-color: #f3f2eb;
+	}
+.color5
+	{
+	background-color: #e1e0cc;
+	}
+.color6
+	{
+	background-color: #e1e0cc;
+	}
+.backgroundColor
+	{
+	background-color: #FFFFFF;
+	}
+
+.leftsidebox
+	{
+	border-style:solid;background-color:#ea591b;border-color:#ea591b;border-width:thin;
+	}
+.maindatabox
+	{
+	border-style:solid;background-color:#CCCCCC;border-width:thin;
+	}
+.bsearchbox
+	{
+	border-style:solid;background-color:#f3f2eb;border-color:#ea591b;border-width:thin;
+	}
+.advertbox
+	{
+	border-style:solid;background-color:#f3f2eb;border-color:#ea591b;border-width:thin;
+	}
+.dictionaryselect
+	{
+	border:none;width:180;background-color:f3f2eb;
+	}
+.visitcounterbox
+	{
+	border-style:groove;background-color:#ed870f;border-color:#ea591b;border-width:2pt 2pt 2pt 2pt;
+	}
+.needlogin
+	{
+	border-style:groove;groove;border-color:#69c0b8;border-width:thin;background-color:#CCCCCC;
+	}
+.quotebox
+	{
+	border-style:groove;groove;border-color:#000000;border-width:thin
+	}
